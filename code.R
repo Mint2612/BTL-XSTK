@@ -22,7 +22,7 @@
 
 # ============================== 0. CẤU HÌNH =================================
 
-DATA_PATH <- "/home/thai/Desktop/Github/xstk/BTL-XSTK/archive/Intel_CPUs.csv"   # <-- đường dẫn tương đối; sửa nếu file nằm nơi khác
+DATA_PATH <- "archive/Intel_CPUs.csv"  # đường dẫn tương đối tính từ thư mục chứa code.R
 ALPHA     <- 0.05               # mức ý nghĩa
 SEED      <- 2026               # cố định chia train/test
 TRAIN_PCT <- 0.8                # tỉ lệ tập huấn luyện
