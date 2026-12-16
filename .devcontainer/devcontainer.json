@@ -1,4 +1,5 @@
 {
   "name": "BTL-XSTK (R)",
-  "build": { "dockerfile": "Dockerfile" }
+  "build": { "dockerfile": "Dockerfile" },
+  "postCreateCommand": "git config --global --add safe.directory ${containerWorkspaceFolder}"
 }
