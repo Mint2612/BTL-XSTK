@@ -1,0 +1,3 @@
+"Phạm vi","χ²","Bậc tự do","p-value","V Cramér","Kết luận (α = 0.05)"
+"4 phân khúc × tùy chọn nhúng",487.68,3,"<0.001",0.475,"Bác bỏ H0"
+"3 phân khúc (không gồm Embedded) × tùy chọn nhúng",4.54,2,"0.1034",0.048,"Không bác bỏ H0"

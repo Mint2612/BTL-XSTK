@@ -1,0 +1,7 @@
+"Cặp phân khúc","Chênh lệch TB","Ước lượng Hodges-Lehmann (W)","CI 95% (Hodges-Lehmann)","Kết luận"
+"Mobile-Desktop",-40.68,-39,"[-43.00; -37.00]","Khác 0"
+"Server-Desktop",31.94,30,"[27.00; 35.00]","Khác 0"
+"Embedded-Desktop",-30.01,-30,"[-35.00; -26.80]","Khác 0"
+"Server-Mobile",72.63,70,"[68.00; 74.90]","Khác 0"
+"Embedded-Mobile",10.67,8,"[4.00; 10.50]","Khác 0"
+"Embedded-Server",-61.96,-60,"[-69.00; -55.00]","Khác 0"
