@@ -1,0 +1,5 @@
+"CPU","Phân khúc","Số nhân","Xung nhịp (GHz)","Tiến trình (nm)","Tùy chọn nhúng","TDP dự báo (W)","Khoảng dự báo 95% (W)"
+"A","Desktop",4,3.5,14,"No","85.6","[44.1; 127.0]"
+"B","Server",16,2.4,14,"No","123.8","[82.3; 165.2]"
+"C","Mobile",2,1.8,14,"No","15.2","[0.0; 56.6]*"
+"D","Embedded",4,2,22,"Yes","38.0","[0.0; 79.5]*"
