@@ -157,6 +157,33 @@ Mỗi bảng được lưu thành **PNG** (để chèn báo cáo) và **CSV** c�
 | 17 | Biểu đồ tương tác giữa phân khúc và thế hệ tiến trình |
 | 18 | Hồi quy đơn TDP theo số nhân và phần dư |
 
+### Đối chiếu số bảng và hình giữa code và báo cáo
+
+**Số trong code không trùng số trong báo cáo.** Code đánh số theo thứ tự chạy (các phân tích gốc là 1-26, phần mở rộng 5.7 nối tiếp thành 27-47), còn báo cáo đánh số theo thứ tự xuất hiện trong bài và có thêm Bảng 1-4 (mô tả biến, mục tiêu, tiền xử lí...) cùng Bảng 43 (tổng hợp) không có file tương ứng. Số liệu trong hai nơi là một. Ví dụ `bang41.csv` (hồi quy đơn) là **Bảng 33** trong báo cáo, còn **Bảng 41** của báo cáo (sai số dự báo trên tập kiểm tra) là `bang26`.
+
+**Bảng** (file `bangNN` -> số trong báo cáo):
+
+| File `bang` | Báo cáo | File `bang` | Báo cáo | File `bang` | Báo cáo |
+|---|---|---|---|---|---|
+| 01 | Bảng 5 | 17 | Bảng 23 | 33 | chưa có bảng riêng |
+| 02 | Bảng 6 | 18 | Bảng 28 | 34 | Bảng 26 |
+| 03 | Bảng 7 | 19 | Bảng 29 | 35 | Bảng 27 |
+| 04 | Bảng 8 | 20 | Bảng 30 | 36 | chưa có bảng riêng |
+| 05 | Bảng 9 | 21 | Bảng 34 | 37 | chưa có bảng riêng |
+| 06 | Bảng 10 | 22 | Bảng 36 | 38 | Bảng 31 |
+| 07 | Bảng 11 | 23 | Bảng 37 | 39 | Bảng 32 |
+| 08 | Bảng 12 | 24 | Bảng 38 | 40 | chưa có bảng riêng |
+| 09 | Bảng 13 | 25 | Bảng 39 | 41 | Bảng 33 |
+| 10 | Bảng 14 | 26 | Bảng 41 | 42 | Bảng 35 |
+| 11 | Bảng 15 | 27 | chưa có bảng riêng | 43 | Bảng 40 |
+| 12 | Bảng 16 | 28 | chưa có bảng riêng | 44 | chưa có bảng riêng |
+| 13 | Bảng 17 | 29 | Bảng 18 | 45 | chưa có bảng riêng |
+| 14 | Bảng 19 | 30 | Bảng 20 | 46 | chưa có bảng riêng |
+| 15 | Bảng 21 | 31 | Bảng 24 | 47 | Bảng 42 |
+| 16 | Bảng 22 | 32 | Bảng 25 | | |
+
+**Hình** (file `hinhNN_...` -> số trong báo cáo): hình 1-10 trùng số với báo cáo; hình 11-13 của code ứng với **Hình 13-15**; hình 17 -> **Hình 11**; hình 18 -> **Hình 12**; hình 14, 15, 16 chưa có trong báo cáo.
+
 ## 7. Kết quả chính
 
 - TDP trung bình theo phân khúc: Server (97,8 W) > Desktop (65,9 W) > Embedded (35,8 W) > Mobile (25,2 W). ANOVA, Kruskal-Wallis và Tukey / Wilcoxon đều cho thấy 6 cặp phân khúc đều khác nhau có ý nghĩa.
