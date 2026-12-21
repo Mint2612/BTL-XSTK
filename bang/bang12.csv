@@ -1,3 +1,5 @@
-"Kiểm định","Thống kê","p-value","Kết luận (α = 0.05)"
-"t-test một mẫu","t = 0.68 (df = 592)","0.4961","Không bác bỏ H0"
-"Wilcoxon signed-rank","V = 55008","0.7256","Không bác bỏ H0"
+"","TDP","Số nhân","Xung nhịp","Tiến trình"
+"TDP",1,0.619,0.463,-0.118
+"Số nhân",0.619,1,-0.025,-0.283
+"Xung nhịp",0.463,-0.025,1,-0.376
+"Tiến trình",-0.118,-0.283,-0.376,1

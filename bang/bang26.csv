@@ -1,3 +1,4 @@
-"Mô hình","MAE (W)","RMSE (W)","R² (tập kiểm tra)"
-"Mô hình 1: TDP",15.73,21.51,0.7389
-"Mô hình 2: log(TDP)",19.38,32.68,0.397
+"Hiệu ứng","p (TDP)","p (log TDP)","p (hạng của TDP)","Kết luận qua 3 cách"
+"Phân khúc (A)","<0.001","<0.001","<0.001","Nhất quán"
+"Tiến trình (B)","0.0466","<0.001","0.1666","Không nhất quán"
+"Tương tác A × B","<0.001","<0.001","<0.001","Nhất quán"

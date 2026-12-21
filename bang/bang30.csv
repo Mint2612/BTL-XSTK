@@ -1,4 +1,3 @@
-"Biến X","r Pearson","CI 95% của r","r riêng phần","p (riêng phần)"
-"Số nhân",0.619,"[0.592; 0.644]",0.775,"<0.001"
-"Xung nhịp cơ bản (GHz)",0.463,"[0.429; 0.496]",0.7,"<0.001"
-"Tiến trình (nm)",-0.118,"[-0.159; -0.076]",0.44,"<0.001"
+"Kiểm định","Thống kê","p-value","Kết luận (α = 0.05)"
+"t-test Welch","t = 12.58 (df = 1375)","<0.001","Bác bỏ H0"
+"Wilcoxon rank-sum","W = 557488","<0.001","Bác bỏ H0"

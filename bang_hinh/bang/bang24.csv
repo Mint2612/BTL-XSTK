@@ -1,0 +1,9 @@
+"Phân khúc","Tiến trình","n","TDP trung bình (W)","Độ lệch chuẩn (W)"
+"Desktop","≤ 22 nm",209,58.2,28.88
+"Desktop","> 22 nm",384,70.03,30.92
+"Mobile","≤ 22 nm",282,24.24,15.07
+"Mobile","> 22 nm",407,25.82,14.9
+"Server","≤ 22 nm",344,106.48,54.28
+"Server","> 22 nm",365,89.63,36.14
+"Embedded","≤ 22 nm",115,39.19,25.45
+"Embedded","> 22 nm",53,28.6,26.36

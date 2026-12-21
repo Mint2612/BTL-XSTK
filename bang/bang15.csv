@@ -1,3 +1,5 @@
-"Nguồn biến thiên","Bậc tự do","Tổng bình phương","Bình phương TB","F","p-value"
-"Giữa các nhóm (Phân khúc)",3,1964910.9,654970.3,"597.19","<0.001"
-"Trong nội bộ nhóm (Phần dư)",2155,2363488.8,1096.7,"",""
+"Phân khúc","n","TDP trung bình (W)","CI 95% dưới","CI 95% trên"
+"Desktop",593,65.86,63.38,68.34
+"Mobile",689,25.17,24.05,26.29
+"Server",709,97.8,94.37,101.24
+"Embedded",168,35.85,31.87,39.83

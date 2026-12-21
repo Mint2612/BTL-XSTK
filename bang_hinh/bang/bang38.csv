@@ -1,0 +1,3 @@
+"Mô hình","p Shapiro-Wilk","p Breusch-Pagan","Số điểm Cook > 4/n"
+"Mô hình 1: TDP","<0.001","<0.001",74
+"Mô hình 2: log(TDP)","<0.001","<0.001",118

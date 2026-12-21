@@ -1,0 +1,7 @@
+"Cặp phân khúc","Chênh lệch TB","Cận dưới 95%","Cận trên 95%","p hiệu chỉnh","Kết luận"
+"Mobile-Desktop",-40.68,-45.45,-35.92,"<0.001","Bác bỏ H0"
+"Server-Desktop",31.94,27.21,36.68,"<0.001","Bác bỏ H0"
+"Embedded-Desktop",-30.01,-37.45,-22.57,"<0.001","Bác bỏ H0"
+"Server-Mobile",72.63,68.07,77.18,"<0.001","Bác bỏ H0"
+"Embedded-Mobile",10.67,3.35,18,"0.0011","Bác bỏ H0"
+"Embedded-Server",-61.96,-69.26,-54.65,"<0.001","Bác bỏ H0"

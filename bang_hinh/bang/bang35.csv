@@ -1,0 +1,6 @@
+"Biến","Bậc tự do","F từng phần","p-value","R² riêng phần","Hệ số chuẩn hóa β*"
+"nb_of_Cores",1,1945.4,"<0.001",0.531,"0.581"
+"Processor_Base_Frequency",1,1010.1,"<0.001",0.37,"0.468"
+"Lithography",1,294.8,"<0.001",0.146,"0.243"
+"Vertical_Segment",3,226.9,"<0.001",0.284,"Mobile -0.160; Server 0.228; Embedded 0.005"
+"Embedded_Options_Available",1,41.7,"<0.001",0.024,"-0.085"

@@ -1,0 +1,4 @@
+"Biến X","r Pearson","p (Pearson)","rho Spearman","p (Spearman)"
+"Số nhân",0.619,"<0.001",0.502,"<0.001"
+"Xung nhịp cơ bản (GHz)",0.463,"<0.001",0.593,"<0.001"
+"Tiến trình (nm)",-0.118,"<0.001",-0.035,"0.1043"

@@ -1,3 +1,4 @@
-"Mô hình","R²","R² hiệu chỉnh","F","p-value (F)","Sai số chuẩn phần dư"
-"Mô hình 1: TDP",0.7844,0.7835,893.4,"<0.001",21.102
-"Mô hình 2: log(TDP)",0.7267,0.7256,653,"<0.001",0.487
+"Kiểm định","Thống kê","p-value","Kết luận (α = 0.05)"
+"Shapiro-Wilk (phần dư chuẩn)","W = 0.9447","<0.001","Bác bỏ H0"
+"Bartlett (đồng nhất phương sai)","K² = 775.76","<0.001","Bác bỏ H0"
+"Levene (đồng nhất phương sai)","F = 130.73","<0.001","Bác bỏ H0"
