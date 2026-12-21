@@ -78,70 +78,63 @@ Hai tham số khác được đặt ngay trong phần 5.7: `SIGMA0 <- 30` (mốc
 
 | Phần | Nội dung | Đầu ra |
 |---|---|---|
-| 0 | Cấu hình và hàm tiện ích (`show_save`, `save_table`, `with_rn`, `fmt_p`, `ket_luan`) | - |
+| 0 | Cấu hình và hàm tiện ích (`show_save`, `save_table`, `show_console`, `with_rn`, `fmt_p`, `ket_luan`) | - |
 | 3 | Tiền xử lí: đọc dữ liệu, lọc 6 biến, xóa dòng khuyết, thống nhất đơn vị (MHz -> GHz), chuyển factor | Dữ liệu sạch `data` |
-| 4 | Thống kê mô tả | Bảng 1-10, Hình 1-9 |
-| 5.1 | Khoảng tin cậy 95% của TDP theo phân khúc; kiểm định một mẫu (t-test, Wilcoxon cho TDP Desktop; kiểm định tỉ lệ cho tùy chọn nhúng) | Bảng 11-13 |
-| 5.2 | Kiểm định hệ số tương quan giữa TDP và từng biến X (Pearson, Spearman) | Bảng 14 |
-| 5.3 | ANOVA một nhân tố (TDP theo phân khúc), kiểm tra giả định (Shapiro-Wilk, Bartlett, Levene), Tukey HSD | Bảng 15-17, Hình 10 |
-| 5.4 | Kruskal-Wallis (kèm cỡ ảnh hưởng ε²), Wilcoxon từng cặp (hiệu chỉnh Bonferroni) | Bảng 18-19 |
-| 5.5 | So sánh TDP theo tùy chọn nhúng (t-test Welch, Wilcoxon) | Bảng 20 |
-| 5.6 | Hồi quy tuyến tính bội (mô hình TDP và log(TDP)), VIF, kiểm tra giả định, chọn biến theo AIC, đánh giá MAE / RMSE | Bảng 21-26, Hình 11-13 |
-| 5.7 | **Mở rộng:** khoảng tin cậy bootstrap và lũy thừa t-test; kiểm định phương sai một mẫu (χ²); tương quan riêng phần; ANOVA hai nhân tố; Hodges-Lehmann và d của Cohen; so sánh hai phương sai (F-test, Levene); so sánh hai tỉ lệ và χ² độc lập; hồi quy đơn; F từng phần, HC3, khoảng dự báo, độ phủ; mô hình có tương tác | Bảng 27-47, Hình 14-18 |
+| 4 | Thống kê mô tả | Bảng 5-14, Hình 1-9 |
+| 5.1 | Khoảng tin cậy 95% của TDP theo phân khúc; kiểm định một mẫu (t-test, Wilcoxon cho TDP Desktop; kiểm định tỉ lệ cho tùy chọn nhúng) | Bảng 15-17 |
+| 5.2 | Kiểm định hệ số tương quan giữa TDP và từng biến X (Pearson, Spearman) | Bảng 19 |
+| 5.3 | ANOVA một nhân tố (TDP theo phân khúc), kiểm tra giả định (Shapiro-Wilk, Bartlett, Levene), Tukey HSD | Bảng 21-23, Hình 10 |
+| 5.4 | Kruskal-Wallis (kèm cỡ ảnh hưởng ε²), Wilcoxon từng cặp (hiệu chỉnh Bonferroni) | Bảng 28-29 |
+| 5.5 | So sánh TDP theo tùy chọn nhúng (t-test Welch, Wilcoxon) | Bảng 30 |
+| 5.6 | Hồi quy tuyến tính bội (mô hình TDP và log(TDP)), VIF, kiểm tra giả định, chọn biến theo AIC, đánh giá MAE / RMSE | Bảng 34, 36-39, 41, Hình 13-15 |
+| 5.7 | Mở rộng: kiểm định phương sai một mẫu (χ²); tương quan riêng phần; ANOVA hai nhân tố; so sánh hai phương sai (F-test, Levene); so sánh hai tỉ lệ và χ² độc lập; hồi quy đơn; F từng phần, HC3, khoảng dự báo; mô hình có tương tác | Bảng 18, 20, 24-27, 31-33, 35, 40, 42, Hình 11-12 |
 
 ## 6. Đầu ra
 
-Mỗi bảng được lưu thành **PNG** (để chèn báo cáo) và **CSV** cùng tên.
+Số trong tên file **trùng với số Bảng / Hình trong báo cáo**. Mỗi bảng được lưu thành **PNG** (để chèn báo cáo) và **CSV** cùng tên. Mỗi lần chạy, code xóa sạch kết quả cũ trong `bang/` và `hinh/`, nên hai thư mục luôn chỉ chứa đúng các bảng và hình của báo cáo.
 
-**Thư mục `bang/`** (`bang01` ... `bang47`)
+Bảng 1-4 và Bảng 43 của báo cáo (mô tả biến, mục tiêu, điều kiện áp dụng, tiền xử lí, tổng hợp kết quả) được lập trực tiếp trong báo cáo nên không có file ở đây.
+
+**Thư mục `bang/`** (`bang05` ... `bang42`)
 
 | Bảng | Nội dung |
 |---|---|
-| 1-2 | Tần số và tỉ lệ theo phân khúc / tùy chọn nhúng |
-| 3-4 | Phân khúc x tùy chọn nhúng (số lượng, tỉ lệ %) |
-| 5-6 | Thống kê TDP theo phân khúc / tùy chọn nhúng |
-| 7 | Thống kê mô tả các biến định lượng |
-| 8-9 | Ma trận tương quan Pearson / Spearman |
-| 10 | Trung bình các biến X theo phân khúc |
-| 11 | Khoảng tin cậy 95% của TDP trung bình theo phân khúc |
-| 12 | Kiểm định một mẫu: TDP của Desktop so với mốc `MU0` |
-| 13 | Kiểm định tỉ lệ CPU có tùy chọn nhúng |
-| 14 | Kiểm định hệ số tương quan giữa TDP và các biến X |
-| 15 | Bảng ANOVA một nhân tố |
-| 16 | Kiểm tra giả định ANOVA |
-| 17 | Tukey HSD |
-| 18 | Kruskal-Wallis |
-| 19 | Wilcoxon từng cặp (Bonferroni) |
-| 20 | So sánh TDP giữa nhóm No và Yes |
-| 21 | Hệ số hồi quy mô hình 1 |
-| 22 | Độ phù hợp (R², R² hiệu chỉnh, F) của 2 mô hình |
-| 23 | VIF (GVIF) của mô hình 1 |
-| 24 | Kiểm tra giả định hồi quy (Shapiro-Wilk, Breusch-Pagan, điểm Cook) |
-| 25 | Chọn biến theo AIC cho mô hình 2 |
-| 26 | MAE, RMSE, R² trên tập kiểm tra |
-| 27 | Khoảng tin cậy t và khoảng bootstrap (B = 5000) của TDP trung bình |
-| 28 | Lũy thừa của t-test một mẫu (TDP Desktop so với 65 W) |
-| 29 | Kiểm định phương sai một mẫu (χ²), H₀: σ = 30 W, theo từng phân khúc |
-| 30 | Tương quan Pearson (CI 95%) và tương quan riêng phần với TDP |
-| 31 | Thống kê TDP theo phân khúc và thế hệ tiến trình |
-| 32 | ANOVA hai nhân tố (tổng bình phương loại III) |
-| 33 | Kiểm tra giả định của ANOVA hai nhân tố |
-| 34 | Độ bền của kết luận ANOVA hai nhân tố (TDP, log(TDP), hạng của TDP) |
-| 35 | Hiệu ứng đơn giản của tiến trình trong từng phân khúc (Bonferroni) |
-| 36 | Ước lượng Hodges-Lehmann cho chênh lệch TDP giữa các phân khúc |
-| 37 | Cỡ ảnh hưởng (d của Cohen) của các so sánh trung bình |
-| 38 | So sánh phương sai hai mẫu (F-test, Levene) |
-| 39 | So sánh tỉ lệ CPU có tùy chọn nhúng giữa các phân khúc |
-| 40 | Kiểm định độc lập χ² giữa phân khúc và tùy chọn nhúng (V Cramér) |
-| 41 | Hồi quy đơn TDP ~ X và hệ số tương ứng trong hồi quy bội |
-| 42 | Kiểm định F từng phần và hệ số chuẩn hóa của mô hình 1 |
-| 43 | Sai số chuẩn OLS và sai số chuẩn bền vững HC3 của mô hình 1 |
-| 44 | Dự báo TDP cho bốn cấu hình CPU giả định (kèm khoảng dự báo 95%) |
-| 45 | Độ phủ thực tế của khoảng dự báo 95% trên tập kiểm tra |
-| 46 | So sánh mô hình 1 và mô hình có tương tác (F lồng nhau, AIC, sai số kiểm tra) |
-| 47 | Ảnh hưởng của số nhân lên TDP theo từng phân khúc (mô hình mở rộng) |
+| 5-6 | Tần số và tỉ lệ theo phân khúc / tùy chọn nhúng |
+| 7-8 | Phân khúc x tùy chọn nhúng (số lượng, tỉ lệ %) |
+| 9-10 | Thống kê TDP theo phân khúc / tùy chọn nhúng |
+| 11 | Thống kê mô tả các biến định lượng |
+| 12-13 | Ma trận tương quan Pearson / Spearman |
+| 14 | Trung bình các biến X theo phân khúc |
+| 15 | Khoảng tin cậy 95% của TDP trung bình theo phân khúc |
+| 16 | Kiểm định một mẫu: TDP của Desktop so với mốc `MU0` |
+| 17 | Kiểm định tỉ lệ CPU có tùy chọn nhúng |
+| 18 | Kiểm định phương sai một mẫu (χ²), H₀: σ = 30 W |
+| 19 | Kiểm định hệ số tương quan giữa TDP và các biến X |
+| 20 | Tương quan Pearson (CI 95%) và tương quan riêng phần với TDP |
+| 21 | Bảng ANOVA một nhân tố |
+| 22 | Kiểm tra giả định ANOVA |
+| 23 | Tukey HSD |
+| 24 | Thống kê TDP theo phân khúc và thế hệ tiến trình |
+| 25 | ANOVA hai nhân tố (tổng bình phương loại III) |
+| 26 | Độ bền của kết luận ANOVA hai nhân tố (TDP, log(TDP), hạng của TDP) |
+| 27 | Hiệu ứng đơn giản của tiến trình trong từng phân khúc (Bonferroni) |
+| 28 | Kruskal-Wallis |
+| 29 | Wilcoxon từng cặp (Bonferroni) |
+| 30 | So sánh TDP giữa nhóm No và Yes |
+| 31 | So sánh phương sai hai mẫu (F-test, Levene) |
+| 32 | So sánh tỉ lệ CPU có tùy chọn nhúng giữa các phân khúc |
+| 33 | Hồi quy đơn TDP ~ X và hệ số tương ứng trong hồi quy bội |
+| 34 | Hệ số hồi quy mô hình 1 |
+| 35 | Kiểm định F từng phần, R² riêng phần và hệ số chuẩn hóa của mô hình 1 |
+| 36 | Độ phù hợp (R², R² hiệu chỉnh, F) của 2 mô hình |
+| 37 | VIF (GVIF) của mô hình 1 |
+| 38 | Kiểm tra giả định hồi quy (Shapiro-Wilk, Breusch-Pagan, điểm Cook) |
+| 39 | Chọn biến theo AIC cho mô hình 2 |
+| 40 | Sai số chuẩn OLS và sai số chuẩn bền vững HC3 của mô hình 1 |
+| 41 | MAE, RMSE, R² trên tập kiểm tra |
+| 42 | Ảnh hưởng của số nhân lên TDP theo từng phân khúc (mô hình mở rộng) |
 
-**Thư mục `hinh/`** (`hinh01_...` ... `hinh18_...`)
+**Thư mục `hinh/`** (`hinh01_...` ... `hinh15_...`)
 
 | Hình | Nội dung |
 |---|---|
@@ -149,40 +142,12 @@ Mỗi bảng được lưu thành **PNG** (để chèn báo cáo) và **CSV** c�
 | 4-5 | Boxplot TDP theo phân khúc / tùy chọn nhúng |
 | 6-9 | Phân bố TDP, số nhân, xung nhịp, tiến trình |
 | 10 | Q-Q plot phần dư ANOVA |
-| 11-12 | Biểu đồ chẩn đoán phần dư mô hình 1 / mô hình 2 |
-| 13 | TDP thực tế và TDP dự báo trên tập kiểm tra |
-| 14 | Khoảng tin cậy của TDP trung bình theo phân khúc (t và bootstrap) |
-| 15 | Phân tán của TDP |
-| 16 | Khoảng tin cậy đồng thời Tukey HSD |
-| 17 | Biểu đồ tương tác giữa phân khúc và thế hệ tiến trình |
-| 18 | Hồi quy đơn TDP theo số nhân và phần dư |
+| 11 | Biểu đồ tương tác giữa phân khúc và thế hệ tiến trình |
+| 12 | Hồi quy đơn TDP theo số nhân (đường hồi quy, phần dư) |
+| 13-14 | Biểu đồ chẩn đoán phần dư mô hình 1 / mô hình 2 |
+| 15 | TDP thực tế và TDP dự báo trên tập kiểm tra |
 
-### Đối chiếu số bảng và hình giữa code và báo cáo
-
-**Số trong code không trùng số trong báo cáo.** Code đánh số theo thứ tự chạy (các phân tích gốc là 1-26, phần mở rộng 5.7 nối tiếp thành 27-47), còn báo cáo đánh số theo thứ tự xuất hiện trong bài và có thêm Bảng 1-4 (mô tả biến, mục tiêu, tiền xử lí...) cùng Bảng 43 (tổng hợp) không có file tương ứng. Số liệu trong hai nơi là một. Ví dụ `bang41.csv` (hồi quy đơn) là **Bảng 33** trong báo cáo, còn **Bảng 41** của báo cáo (sai số dự báo trên tập kiểm tra) là `bang26`.
-
-**Bảng** (file `bangNN` -> số trong báo cáo):
-
-| File `bang` | Báo cáo | File `bang` | Báo cáo | File `bang` | Báo cáo |
-|---|---|---|---|---|---|
-| 01 | Bảng 5 | 17 | Bảng 23 | 33 | chưa có bảng riêng |
-| 02 | Bảng 6 | 18 | Bảng 28 | 34 | Bảng 26 |
-| 03 | Bảng 7 | 19 | Bảng 29 | 35 | Bảng 27 |
-| 04 | Bảng 8 | 20 | Bảng 30 | 36 | chưa có bảng riêng |
-| 05 | Bảng 9 | 21 | Bảng 34 | 37 | chưa có bảng riêng |
-| 06 | Bảng 10 | 22 | Bảng 36 | 38 | Bảng 31 |
-| 07 | Bảng 11 | 23 | Bảng 37 | 39 | Bảng 32 |
-| 08 | Bảng 12 | 24 | Bảng 38 | 40 | chưa có bảng riêng |
-| 09 | Bảng 13 | 25 | Bảng 39 | 41 | Bảng 33 |
-| 10 | Bảng 14 | 26 | Bảng 41 | 42 | Bảng 35 |
-| 11 | Bảng 15 | 27 | chưa có bảng riêng | 43 | Bảng 40 |
-| 12 | Bảng 16 | 28 | chưa có bảng riêng | 44 | chưa có bảng riêng |
-| 13 | Bảng 17 | 29 | Bảng 18 | 45 | chưa có bảng riêng |
-| 14 | Bảng 19 | 30 | Bảng 20 | 46 | chưa có bảng riêng |
-| 15 | Bảng 21 | 31 | Bảng 24 | 47 | Bảng 42 |
-| 16 | Bảng 22 | 32 | Bảng 25 | | |
-
-**Hình** (file `hinhNN_...` -> số trong báo cáo): hình 1-10 trùng số với báo cáo; hình 11-13 của code ứng với **Hình 13-15**; hình 17 -> **Hình 11**; hình 18 -> **Hình 12**; hình 14, 15, 16 chưa có trong báo cáo.
+**Số liệu phụ chỉ in ra console** (không lưu thành bảng, được trích trong phần nhận xét của báo cáo): khoảng tin cậy bootstrap, lũy thừa của t-test một mẫu, d của Cohen, kiểm tra giả định ANOVA hai nhân tố, kiểm định χ² độc lập, dự báo cho bốn CPU giả định, độ phủ của khoảng dự báo, so sánh mô hình có tương tác.
 
 ## 7. Kết quả chính
 
